@@ -63,7 +63,7 @@
   ],
   "dependencies": {
     "@raycast/api": "^1.37.0",
-    "@raycast/utils": "^1.19.1",
+    "@raycast/utils": "^2.3.3",
     "axios": "^0.32.0"
   },
   "devDependencies": {
