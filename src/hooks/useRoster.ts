@@ -30,14 +30,14 @@ const useRoster = ({ id: id }: { id: number }) => {
         salary: (() => {
           try {
             return `$${String(athlete.contract.salary).replace(/(.)(?=(\d{3})+$)/g, "$1,")}.00`;
-          } catch (e) {
+          } catch {
             return "Unavailable";
           }
         })(),
         draft: (() => {
           try {
             return athlete.draft.displayText;
-          } catch (e) {
+          } catch {
             return "Unavailable";
           }
         })(),
